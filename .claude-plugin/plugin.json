@@ -1,0 +1,13 @@
+{
+  "name": "session-finder",
+  "version": "0.1.0",
+  "description": "Search past Claude Code sessions across all projects and resume the one you want. Filters out junk, groups by time, returns a ready-to-run claude --resume command.",
+  "author": {
+    "name": "Peter Rong",
+    "url": "https://github.com/peterghrong"
+  },
+  "homepage": "https://github.com/peterghrong/claude-find-session",
+  "repository": "https://github.com/peterghrong/claude-find-session",
+  "license": "MIT",
+  "keywords": ["resume", "sessions", "history", "search"]
+}
